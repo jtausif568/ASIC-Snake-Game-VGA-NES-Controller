@@ -29,3 +29,11 @@ Modules provided:
 - top.sv: The top-level module for FPGA implementation. It instantiates and wires together all the core modules (engine, display counters, controller reader) and maps them to the physical pins of the Lattice FPGA.
 
 - vertical_counter.sv: Works in tandem with the horizontal counter to track the vertical pixel position (v-count) or current line number being drawn on the display.
+
+Working Demo link: https://drive.google.com/file/d/10XvGv1Af0ZbfjOKbMD-127IZmaHTdf18/view?usp=sharing 
+
+GDSII:
+<img width="662" height="683" alt="image" src="https://github.com/user-attachments/assets/6d21806f-15b4-455a-bf61-0cc5c1340d7e" />
+
+
+
